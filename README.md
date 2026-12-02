@@ -1,4 +1,9 @@
-![Cloudogu logo](https://cloudogu.com/images/logo.png)
+<p align="center">
+    <a href="https://cloudogu.com/">
+        <img src="https://raw.githubusercontent.com/cloudogu/ces-theme/v0.10.2/dist/images/logo/logo-blue-320px.png" alt="Cloudogu Logo" title="Cloudogu Logo" align="center"  width="160"/>
+    </a>
+</p>
+
 # sample-ldap
 
 https://cloudogu.com
